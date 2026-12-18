@@ -1,0 +1,50 @@
+:root {
+  font-family: Arial, sans-serif;
+  color: #ffffff;
+  background: #0f172a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+  background: #0f172a;
+}
+/* Make all text visible */
+body {
+  color: white;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  color: #ffffff !important;
+}
+
+/* Paragraphs and labels */
+p, span, label, li {
+  color: #ffffff;
+}
+
+/* Booking cards */
+.booking-card {
+  color: white;
+}
+
+/* Buttons */
+button {
+  color: white;
+}
+
+/* Cancel Booking button */
+button {
+  background-color: #2563eb;
+}

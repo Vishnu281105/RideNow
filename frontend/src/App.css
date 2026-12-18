@@ -1,0 +1,738 @@
+/* ==================================
+   RIDENOW - SUNSET ORANGE THEME
+================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fffaf5;
+  color: #292524;
+  font-size: 14px;
+}
+
+.app {
+  min-height: 100vh;
+  width: 100%;
+  background: #fffaf5;
+}
+
+/* NAVBAR */
+
+.navbar {
+  width: 100%;
+  min-height: 62px;
+  padding: 10px 7%;
+  background: #7c2d12;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.navbar h2 {
+  color: white;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.nav-links {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.nav-links button {
+  background: transparent;
+  color: white;
+  border: none;
+  padding: 9px 13px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.nav-links button:hover {
+  background: #9a3412;
+}
+
+/* HERO SECTION */
+
+.hero {
+  min-height: 250px;
+  padding: 35px 9%;
+  background: linear-gradient(120deg, #431407, #9a3412, #ea580c);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+
+.hero-content {
+  max-width: 540px;
+}
+
+.hero-tag {
+  display: inline-block;
+  color: #fed7aa;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.hero h1 {
+  font-size: 35px;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  max-width: 420px;
+  color: #ffedd5;
+  line-height: 1.6;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.hero button {
+  background: #fff7ed;
+  color: #9a3412;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hero-visual {
+  text-align: center;
+  color: #ffedd5;
+}
+
+.hero-visual span {
+  display: block;
+  font-size: 75px;
+  margin-bottom: 8px;
+}
+
+.hero-visual div {
+  font-size: 12px;
+}
+
+/* COMMON BUTTONS */
+
+button {
+  font-family: inherit;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* SERVICES */
+
+.services {
+  width: 100%;
+}
+
+.home-services {
+  padding: 30px 7%;
+  text-align: center;
+  background: #fffaf5;
+}
+
+.home-services h2,
+.why-section h2 {
+  font-size: 25px;
+  color: #7c2d12;
+  margin-bottom: 8px;
+}
+
+.section-description {
+  color: #78716c;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+.home-service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.service-card {
+  background: white;
+  color: #431407;
+  border: 1px solid #fed7aa;
+  border-radius: 10px;
+  padding: 18px 12px;
+  text-align: center;
+  min-width: 0;
+  box-shadow: 0 3px 12px rgba(124, 45, 18, 0.07);
+  transition: 0.2s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-3px);
+  border-color: #f97316;
+  box-shadow: 0 5px 14px rgba(124, 45, 18, 0.12);
+}
+
+.service-icon {
+  display: block;
+  font-size: 32px;
+  margin-bottom: 9px;
+}
+
+.service-card h3 {
+  color: #7c2d12;
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.service-card p {
+  color: #78716c;
+  font-size: 12px;
+}
+
+.create-account-btn {
+  margin-top: 22px;
+  padding: 10px 22px;
+  background: #ea580c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* WHY CHOOSE US */
+
+.why-section {
+  background: #fff1e6;
+  padding: 30px 7%;
+  text-align: center;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  max-width: 950px;
+  margin: 20px auto 0;
+}
+
+.why-card {
+  padding: 17px 12px;
+  background: white;
+  border: 1px solid #fed7aa;
+  border-radius: 9px;
+}
+
+.why-card span {
+  font-size: 27px;
+}
+
+.why-card h3 {
+  color: #9a3412;
+  font-size: 15px;
+  margin: 8px 0;
+}
+
+.why-card p {
+  color: #78716c;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* DASHBOARD AND GENERAL PAGES */
+
+.dashboard-page {
+  max-width: 1050px;
+  width: 90%;
+  margin: 25px auto;
+  padding: 23px;
+  background: white;
+  border: 1px solid #fed7aa;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(124, 45, 18, 0.06);
+}
+
+.dashboard-page > h1 {
+  color: #7c2d12;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.dashboard-page > h2 {
+  color: #9a3412;
+  font-size: 19px;
+  margin: 12px 0;
+}
+
+.dashboard-page > p {
+  color: #78716c;
+  margin: 10px 0;
+}
+
+.sub-heading {
+  margin-top: 25px !important;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #fed7aa;
+}
+
+/* SERVICE GRID - DASHBOARDS */
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.clickable-card {
+  cursor: pointer;
+}
+
+.clickable-card:hover {
+  background: #fff1e6;
+}
+
+/* DASHBOARD ACTIONS */
+
+.dashboard-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+
+.dashboard-page > button,
+.dashboard-actions button,
+.admin-dashboard > button {
+  background: #ea580c;
+  color: white;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 5px;
+  margin: 6px 5px 6px 0;
+  cursor: pointer;
+}
+
+.danger-btn {
+  background: #b91c1c !important;
+  color: white !important;
+}
+
+.secondary-btn {
+  background: #fff1e6;
+  color: #9a3412;
+  border: 1px solid #fdba74;
+  padding: 9px 15px;
+  border-radius: 5px;
+  margin-top: 12px;
+  cursor: pointer;
+}
+
+/* AUTH AND BOOKING PAGES */
+
+.auth-container {
+  max-width: 440px;
+  width: 90%;
+  margin: 30px auto;
+  padding: 22px;
+  background: white;
+  border: 1px solid #fed7aa;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(124, 45, 18, 0.08);
+}
+
+.auth-card h1 {
+  color: #7c2d12;
+  font-size: 25px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.auth-description {
+  color: #78716c;
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.auth-card label {
+  display: block;
+  color: #44403c;
+  font-weight: 600;
+  margin: 10px 0 5px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0 10px;
+  border: 1px solid #e7c8b2;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  background: white;
+  color: #292524;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #ea580c;
+  box-shadow: 0 0 0 2px rgba(234, 88, 12, 0.1);
+}
+
+.submit-btn {
+  width: 100%;
+  background: #ea580c;
+  color: white;
+  border: none;
+  padding: 11px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.form-message {
+  text-align: center;
+  color: #9a3412;
+  margin: 12px 0;
+}
+
+.switch-text {
+  text-align: center;
+  margin-top: 18px;
+  color: #57534e;
+  font-size: 13px;
+}
+
+.text-btn {
+  background: none;
+  color: #ea580c;
+  border: none;
+  font-weight: bold;
+  margin-left: 6px;
+  cursor: pointer;
+}
+
+/* BOOKING CARDS */
+
+.booking-card,
+.admin-booking-card,
+.admin-user-card {
+  background: white;
+  padding: 15px;
+  margin: 8px 0;
+  border: 1px solid #fed7aa;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(124, 45, 18, 0.05);
+}
+
+.booking-card h3,
+.admin-booking-card h3,
+.admin-user-card h3 {
+  color: #9a3412;
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.booking-card p,
+.admin-booking-card p,
+.admin-user-card p {
+  color: #57534e;
+  margin: 6px 0;
+  font-size: 13px;
+}
+
+.booking-card button,
+.admin-booking-card button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+  background: #ea580c;
+  color: white;
+}
+
+/* ADMIN DASHBOARD */
+
+.admin-sidebar {
+  background: #7c2d12;
+  color: white;
+  padding: 14px;
+  border-radius: 8px;
+  margin: 15px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.admin-sidebar h2 {
+  font-size: 16px;
+  margin-right: auto;
+}
+
+.admin-sidebar button {
+  background: #ea580c;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.admin-user-grid,
+.admin-booking-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.logout-btn {
+  background: #b91c1c !important;
+}
+
+/* FOOTER */
+
+footer {
+  background: #7c2d12;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+  margin-top: 25px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 30px 6%;
+    min-height: auto;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  .hero-visual span {
+    font-size: 50px;
+  }
+
+  .home-service-grid,
+  .service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-user-grid,
+  .admin-booking-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 10px 4%;
+  }
+
+  .navbar h2 {
+    font-size: 19px;
+  }
+
+  .nav-links {
+    gap: 2px;
+  }
+
+  .nav-links button {
+    padding: 7px;
+    font-size: 12px;
+  }
+
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero h1 {
+    font-size: 27px;
+  }
+
+  .hero-visual {
+    display: none;
+  }
+
+  .home-services {
+    padding: 25px 5%;
+  }
+
+  .home-services h2 {
+    font-size: 22px;
+  }
+
+  .home-service-grid,
+  .service-grid {
+    gap: 10px;
+  }
+
+  .service-card {
+    padding: 14px 8px;
+  }
+
+  .dashboard-page {
+    width: 94%;
+    padding: 15px;
+  }
+
+  .auth-container {
+    width: 94%;
+    padding: 17px;
+  }
+
+  .admin-sidebar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .admin-sidebar h2 {
+    margin-bottom: 5px;
+  }
+}
+/* ANIMATED HOME SERVICES */
+
+.home-services {
+  background: #ffffff;
+  padding: 35px 7%;
+  text-align: center;
+}
+
+.home-service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 850px;
+  margin: 25px auto;
+}
+
+.animated-card {
+  opacity: 0;
+  animation: slideUp 0.8s ease forwards;
+}
+
+.animated-card:nth-child(1) {
+  animation-delay: 0.2s;
+}
+
+.animated-card:nth-child(2) {
+  animation-delay: 0.4s;
+}
+
+.animated-card:nth-child(3) {
+  animation-delay: 0.6s;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animated-card:hover {
+  transform: translateY(-7px);
+  border-color: #f97316;
+  box-shadow: 0 8px 20px rgba(234, 88, 12, 0.15);
+}
+
+@media (max-width: 600px) {
+  .home-service-grid {
+    grid-template-columns: 1fr;
+    max-width: 320px;
+  }
+}
+/* WHY CHOOSE RIDENOW - TEXT VISIBILITY FIX */
+
+.why-section {
+  background: #fff1e6;
+  padding: 35px 7%;
+  text-align: center;
+}
+
+.why-section h2,
+.why-section h1 {
+  color: #7c2d12 !important;
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.why-section h3 {
+  color: #9a3412 !important;
+}
+
+.why-section p {
+  color: #57534e !important;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.why-card {
+  background: #ffffff;
+  border: 1px solid #fed7aa;
+  border-radius: 10px;
+  padding: 20px;
+}
+/* ADMIN DASHBOARD NUMBER VISIBILITY */
+
+.service-card h1 {
+  color: #c2410c !important;
+  font-size: 30px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.service-card h3 {
+  color: #431407 !important;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.service-card {
+  color: #431407;
+  background: #ffffff;
+  border: 1px solid #fed7aa;
+}
